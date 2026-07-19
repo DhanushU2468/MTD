@@ -47,7 +47,6 @@ Backend     Backend      Backend      Backend
 - Modern React Frontend
 - Spring Boot REST APIs
 - JWT Authentication
-- Email OTP Login
 - Role Based Access Control
 - Single Sign-On (SSO)
 - Dockerized Deployment
